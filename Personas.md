@@ -3,8 +3,8 @@ Voici 3 personas :
 ***
 
 * Robert
-Age : 43 ans 
-Emploi : routier
+# Age : 43 ans 
+# Emploi : routier
 Enfants : 2
 Personnalité : un peu réservé, l'écran lui permet d'être moins timide
 Aime : parler de tout et n'importe quoi et quand il n'a rien à faire, il passe du temps sur son smartphone.
