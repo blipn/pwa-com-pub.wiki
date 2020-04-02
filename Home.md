@@ -1,4 +1,6 @@
-Welcome to the pwa-com-pub wiki!
+pwa-com-pub wiki!
+
+L'application PWA-COM permet aux utilisateurs de discuter entre eux facilement en temps réel et sans authentification.
 
 [Personas](https://github.com/blipn/pwa-com-pub/wiki/Personas)
 
