@@ -1,4 +1,3 @@
-Personas
 Voici 3 personas de personnes ... :
 
 ***
