@@ -1,1 +1,1 @@
-Nos maquettes pourront être retrouvées dans le dossier "Maquettes" du repository.
+Nos maquettes pourront être retrouvées dans le dossier "wiki" du repository.
