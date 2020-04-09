@@ -15,6 +15,7 @@ L'application PWA-COM permet aux utilisateurs de discuter entre eux facilement e
 
 [Maquettes](https://github.com/blipn/pwa-com-pub/wiki/Maquettes)
 
+[Audit](https://github.com/blipn/pwa-com-pub/wiki/Audit)
 
 # Existant
 * Discord : Discord est un serveur permettant de discuter entre amis ou entre communauté, dans des "salons". Il faut être invité pour rentrer dans un salon.
